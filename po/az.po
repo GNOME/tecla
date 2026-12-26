@@ -1,0 +1,52 @@
+# Azerbaijani translation for tecla.
+# Copyright (C) 2026 tecla's COPYRIGHT HOLDER
+# This file is distributed under the same license as the tecla package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tecla gnome-50\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/tecla/issues\n"
+"POT-Creation-Date: 2025-07-08 12:07+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.gnome.Tecla.desktop.in:2
+msgid "Tecla"
+msgstr "Tecla"
+
+#: data/org.gnome.Tecla.desktop.in:3
+msgid "Preview keyboard layouts"
+msgstr "Klaviatura düzümlərini önizləyin"
+
+#: src/tecla-application.c:88
+msgid "Attach to a parent window"
+msgstr "Üst pəncərəyə bağla"
+
+#: src/tecla-application.c:88
+msgid "Window handle"
+msgstr "Pəncərə identifikatoru"
+
+#: src/tecla-application.c:89
+msgid "Display version number"
+msgstr "Versiya nömrəsini göstər"
+
+#: src/tecla-application.c:170
+msgid "Keyboard Layout"
+msgstr "Klaviatura düzümü"
+
+#: src/tecla-application.c:254
+msgid "Key description:"
+msgstr "Düymənin təsviri:"
+
+#: src/tecla-application.c:305
+#, c-format
+msgid " Level %d, character %s."
+msgstr " %d. səviyyə, %s. simvol."
