@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: tecla gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/tecla/issues\n"
 "POT-Creation-Date: 2025-07-08 12:07+0000\n"
-"PO-Revision-Date: 2026-12-26 04:15+0300\n"
+"PO-Revision-Date: 2026-12-26 04:35+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
@@ -24,11 +24,11 @@ msgstr "Tecla"
 
 #: data/org.gnome.Tecla.desktop.in:3
 msgid "Preview keyboard layouts"
-msgstr "Klaviatura düzümünə önbaxış"
+msgstr "Klaviatura düzümlərini önizləyin"
 
 #: src/tecla-application.c:88
 msgid "Attach to a parent window"
-msgstr "Üst pəncərəyə qoş"
+msgstr "Üst pəncərəyə bağla"
 
 #: src/tecla-application.c:88
 msgid "Window handle"
@@ -44,7 +44,7 @@ msgstr "Klaviatura düzümü"
 
 #: src/tecla-application.c:254
 msgid "Key description:"
-msgstr "Düymə təfərrüatları:"
+msgstr "Düymənin təsviri:"
 
 #: src/tecla-application.c:305
 #, c-format
